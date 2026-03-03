@@ -1,0 +1,46 @@
+com.example.myapplication.app-activity-compose-1.8.2-0 C:\Users\pramo\.gradle\caches\9.2.1\transforms\008d15ecab10afaa023952f0c621980b\workspace\transformed\activity-compose-1.8.2\res
+com.example.myapplication.app-annotation-experimental-1.4.1-1 C:\Users\pramo\.gradle\caches\9.2.1\transforms\0468423daf3fa38bca75fa6fe5c86944\workspace\transformed\annotation-experimental-1.4.1\res
+com.example.myapplication.app-ui-util-release-2 C:\Users\pramo\.gradle\caches\9.2.1\transforms\0a9164cc2a0065adfff9cb0af1837d2a\workspace\transformed\ui-util-release\res
+com.example.myapplication.app-startup-runtime-1.1.1-3 C:\Users\pramo\.gradle\caches\9.2.1\transforms\0d26ffaf733b5932cddab0cc81ffc90b\workspace\transformed\startup-runtime-1.1.1\res
+com.example.myapplication.app-core-ktx-1.17.0-4 C:\Users\pramo\.gradle\caches\9.2.1\transforms\10f51b8c5d48ec3c713cea9f865fa490\workspace\transformed\core-ktx-1.17.0\res
+com.example.myapplication.app-activity-1.8.2-5 C:\Users\pramo\.gradle\caches\9.2.1\transforms\1131450f0abd3a6a81e81dbaa9fc3e90\workspace\transformed\activity-1.8.2\res
+com.example.myapplication.app-ui-release-6 C:\Users\pramo\.gradle\caches\9.2.1\transforms\282f6063fc63c6e735de9f75ca17d110\workspace\transformed\ui-release\res
+com.example.myapplication.app-ui-text-release-7 C:\Users\pramo\.gradle\caches\9.2.1\transforms\2dfac487b1593ca1a3ce2b9fa64d4022\workspace\transformed\ui-text-release\res
+com.example.myapplication.app-customview-poolingcontainer-1.0.0-8 C:\Users\pramo\.gradle\caches\9.2.1\transforms\36013ab1dc1058d231c01ec1774fd7f8\workspace\transformed\customview-poolingcontainer-1.0.0\res
+com.example.myapplication.app-material-icons-core-release-9 C:\Users\pramo\.gradle\caches\9.2.1\transforms\36cb6b01f90e85c0a117a8a19e9120b1\workspace\transformed\material-icons-core-release\res
+com.example.myapplication.app-savedstate-10 C:\Users\pramo\.gradle\caches\9.2.1\transforms\39627463c995b0bf693e4b5f963400a6\workspace\transformed\savedstate\res
+com.example.myapplication.app-animation-release-11 C:\Users\pramo\.gradle\caches\9.2.1\transforms\46142fc5d34158c1c58cd6545f173392\workspace\transformed\animation-release\res
+com.example.myapplication.app-ui-test-manifest-1.7.0-12 C:\Users\pramo\.gradle\caches\9.2.1\transforms\4f1785b0029889d76b656f4521e947fc\workspace\transformed\ui-test-manifest-1.7.0\res
+com.example.myapplication.app-core-viewtree-1.0.0-13 C:\Users\pramo\.gradle\caches\9.2.1\transforms\512a8c15b484665d54e952b308ff39f1\workspace\transformed\core-viewtree-1.0.0\res
+com.example.myapplication.app-ui-tooling-preview-release-14 C:\Users\pramo\.gradle\caches\9.2.1\transforms\514cc4a8d8590246bd5d9f59d68c71ad\workspace\transformed\ui-tooling-preview-release\res
+com.example.myapplication.app-profileinstaller-1.4.0-15 C:\Users\pramo\.gradle\caches\9.2.1\transforms\51e7e9c614bcc14b6b64e2264f068e02\workspace\transformed\profileinstaller-1.4.0\res
+com.example.myapplication.app-material-ripple-release-16 C:\Users\pramo\.gradle\caches\9.2.1\transforms\53fbb382e15fb7cd14aae3eb3294dcf3\workspace\transformed\material-ripple-release\res
+com.example.myapplication.app-tracing-1.2.0-17 C:\Users\pramo\.gradle\caches\9.2.1\transforms\6212d4b81a1fe16c250b4d7fffd94127\workspace\transformed\tracing-1.2.0\res
+com.example.myapplication.app-ui-graphics-release-18 C:\Users\pramo\.gradle\caches\9.2.1\transforms\6d80a3f9a430abf5de4186f0781d0ef4\workspace\transformed\ui-graphics-release\res
+com.example.myapplication.app-animation-core-release-19 C:\Users\pramo\.gradle\caches\9.2.1\transforms\79f668b77b39d82eb551550afa889135\workspace\transformed\animation-core-release\res
+com.example.myapplication.app-foundation-layout-release-20 C:\Users\pramo\.gradle\caches\9.2.1\transforms\7c40960d31b401ca975751513143cbb5\workspace\transformed\foundation-layout-release\res
+com.example.myapplication.app-lifecycle-livedata-core-2.10.0-21 C:\Users\pramo\.gradle\caches\9.2.1\transforms\7ca95ec627d5cb6a013085c38eb4a482\workspace\transformed\lifecycle-livedata-core-2.10.0\res
+com.example.myapplication.app-material3-release-22 C:\Users\pramo\.gradle\caches\9.2.1\transforms\7ff641f8f292603c9e7e766394091837\workspace\transformed\material3-release\res
+com.example.myapplication.app-lifecycle-process-2.10.0-23 C:\Users\pramo\.gradle\caches\9.2.1\transforms\81f5eb0071c1b4c7164b23dc2ca7f8de\workspace\transformed\lifecycle-process-2.10.0\res
+com.example.myapplication.app-lifecycle-runtime-24 C:\Users\pramo\.gradle\caches\9.2.1\transforms\89f621f1662f818d9aedab8e9f2c49b4\workspace\transformed\lifecycle-runtime\res
+com.example.myapplication.app-ui-tooling-release-25 C:\Users\pramo\.gradle\caches\9.2.1\transforms\92797aab869e740d027ca780f1b2b55b\workspace\transformed\ui-tooling-release\res
+com.example.myapplication.app-lifecycle-viewmodel-26 C:\Users\pramo\.gradle\caches\9.2.1\transforms\9bea6bde5377ae68dbc09f264530f512\workspace\transformed\lifecycle-viewmodel\res
+com.example.myapplication.app-material-release-27 C:\Users\pramo\.gradle\caches\9.2.1\transforms\b2ba9f7ce0fff13e381725ffbdf0b948\workspace\transformed\material-release\res
+com.example.myapplication.app-emoji2-1.3.0-28 C:\Users\pramo\.gradle\caches\9.2.1\transforms\c07a1d4257322bf0a3b82cebc9158e39\workspace\transformed\emoji2-1.3.0\res
+com.example.myapplication.app-graphics-path-1.0.1-29 C:\Users\pramo\.gradle\caches\9.2.1\transforms\c3b2d2394d856e2ab07c06c5b98897b3\workspace\transformed\graphics-path-1.0.1\res
+com.example.myapplication.app-ui-unit-release-30 C:\Users\pramo\.gradle\caches\9.2.1\transforms\c62c6770538c756f64c1377bea8f0c79\workspace\transformed\ui-unit-release\res
+com.example.myapplication.app-lifecycle-viewmodel-ktx-2.10.0-31 C:\Users\pramo\.gradle\caches\9.2.1\transforms\caffd4e8ce6107ee7df83cfa5148bc69\workspace\transformed\lifecycle-viewmodel-ktx-2.10.0\res
+com.example.myapplication.app-foundation-release-32 C:\Users\pramo\.gradle\caches\9.2.1\transforms\ce7b805ae3efd16b0c4b2163c57e44e8\workspace\transformed\foundation-release\res
+com.example.myapplication.app-activity-ktx-1.8.2-33 C:\Users\pramo\.gradle\caches\9.2.1\transforms\d691f7e18701db7452add6251176413e\workspace\transformed\activity-ktx-1.8.2\res
+com.example.myapplication.app-savedstate-ktx-1.4.0-34 C:\Users\pramo\.gradle\caches\9.2.1\transforms\dfbd2c4e1dd9e2965604696efa0c2b57\workspace\transformed\savedstate-ktx-1.4.0\res
+com.example.myapplication.app-ui-geometry-release-35 C:\Users\pramo\.gradle\caches\9.2.1\transforms\e1e85c197a55a62e93f4a1a0f7534c98\workspace\transformed\ui-geometry-release\res
+com.example.myapplication.app-ui-tooling-data-release-36 C:\Users\pramo\.gradle\caches\9.2.1\transforms\e8915b26a95bf1dd29ef950484196f28\workspace\transformed\ui-tooling-data-release\res
+com.example.myapplication.app-core-runtime-2.2.0-37 C:\Users\pramo\.gradle\caches\9.2.1\transforms\f0eec9d0ba458d3b1e923e25e6f8d4ad\workspace\transformed\core-runtime-2.2.0\res
+com.example.myapplication.app-core-1.17.0-38 C:\Users\pramo\.gradle\caches\9.2.1\transforms\f9bfeedf0e3c538aa6baf8c53de36da0\workspace\transformed\core-1.17.0\res
+com.example.myapplication.app-pngs-39 D:\UNI\6th\Mobile application\Contect app\app\build\generated\res\pngs\debug
+com.example.myapplication.app-updated_navigation_xml-40 D:\UNI\6th\Mobile application\Contect app\app\build\generated\updated_navigation_xml\debug
+com.example.myapplication.app-packageDebugResources-41 D:\UNI\6th\Mobile application\Contect app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.myapplication.app-packageDebugResources-42 D:\UNI\6th\Mobile application\Contect app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.myapplication.app-debug-43 D:\UNI\6th\Mobile application\Contect app\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.myapplication.app-debug-44 D:\UNI\6th\Mobile application\Contect app\app\src\debug\res
+com.example.myapplication.app-main-45 D:\UNI\6th\Mobile application\Contect app\app\src\main\res
