@@ -8,7 +8,7 @@
 
 ## 📱 About The Project
 
-**EduTrack** is a Student Management System developed to simplify the process of managing student information digitally.
+**Student Management System** is an Android application built with Jetpack Compose to simplify the process of managing student information digitally.
 
 The application provides a clean and user-friendly interface where users can add, view, search, update, and delete student records.
 
@@ -35,15 +35,15 @@ Students can be searched using:
 - Email address
 - Phone number
 
-###  User Interface
-
-- Modern Material 3 design
-- Clean and simple interface
-- Easy navigation
-- Student management dashboard
-- Bottom navigation
-- Modern cards and buttons
-- Responsive mobile layout
+### User Interface
+ 
+- Single-screen layout built entirely with Jetpack Compose
+- Material 3 components and theming
+- Input form for student details (ID, name, email, phone)
+- Action buttons for Add, Update, Delete, and Clear All
+- Live search bar
+- Scrollable list of student cards showing name, email, phone, and ID
+- Tap a student card to load their details into the form for editing
 
 ---
 
@@ -77,40 +77,44 @@ Each student record contains the following information:
 
 ## 🏗️ Architecture
 
-The application is organized into separate components for better maintainability.
-
+The application uses a small, straightforward package structure:
+ 
 ```text
-EduTrack_App/
+Student-management-app-main/
 │
 ├── app/
 │   │
 │   └── src/
+│       ├── main/
+│       │   ├── java/
+│       │   │   └── com/example/myapplication/
+│       │   │       ├── database/
+│       │   │       │   └── DatabaseHelper.kt      # SQLite helper (CRUD + search)
+│       │   │       │
+│       │   │       ├── model/
+│       │   │       │   └── Student.kt             # Student data class
+│       │   │       │
+│       │   │       ├── ui/
+│       │   │       │   ├── components/
+│       │   │       │   │   └── StudentCard.kt      # Composable list item
+│       │   │       │   │
+│       │   │       │   └── theme/
+│       │   │       │       ├── Color.kt
+│       │   │       │       ├── Theme.kt
+│       │   │       │       └── Type.kt
+│       │   │       │
+│       │   │       └── MainActivity.kt            # App entry point + main UI
+│       │   │
+│       │   ├── res/                               # Icons, colors, themes, strings
+│       │   └── AndroidManifest.xml
 │       │
-│       └── main/
-│           │
-│           ├── java/
-│           │   │
-│           │   └── com.example.myapplication/
-│           │       │
-│           │       ├── database/
-│           │       │   └── DatabaseHelper.kt
-│           │       │
-│           │       ├── model/
-│           │       │   └── Student.kt
-│           │       │
-│           │       └── MainActivity.kt
-│           │
-│           └── res/
-│
-├── gradle/
-│
-├── build.gradle.kts
-├── gradle.properties
-├── settings.gradle.kts
-├── gradlew
-├── gradlew.bat
-└── README.md
-```
+│       ├── test/
+│       │   └── java/com/example/myapplication/
+│       │       └── ExampleUnitTest.kt              # Default JUnit test (boilerplate)
+│       │
+│       └── androidTest/
+│           └── java/com/example/myapplication/
+│               └── ExampleInstrumentedTest.kt      # Default instrumented test (boilerplat
 
 ---
 
@@ -227,7 +231,7 @@ Click:
 Run ▶
 ```
 
-The EduTrack application will be installed and launched on the selected device.
+The application will be installed and launched on the selected device.
 
 ---
 
@@ -325,53 +329,13 @@ The database automatically creates the required student table when the applicati
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots of the application here.
-
-### Home Screen
-
-```text
-Add your Home Screen screenshot here
-```
-
-### Student List
-
-```text
-Add your Student List screenshot here
-```
-
-### Add Student
-
-```text
-Add your Add Student screenshot here
-```
-
-### Search Student
-
-```text
-Add your Search Student screenshot here
-```
-
-### Edit Student
-
-```text
-Add your Edit Student screenshot here
-```
-
-You can upload screenshots to the repository and add them using:
-
-```markdown
-![Home Screen](screenshots/home.png)
-```
-
----
 
 ## 🌐 Project Repository
 
 GitHub Repository:
 
-**EduTrack_App104**
+**Student-management-app**
 
 Repository URL:
 
@@ -422,7 +386,7 @@ The project demonstrates practical implementation of:
 ---
 
 <p align="center">
-  🎓 <strong>EduTrack</strong>
+  🎓 <strong>Student Management System</strong>
   <br>
   <i>Smart • Simple • Efficient</i>
 </p>
